@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+supabase
+httpx
+openai
+python-dotenv
+python-jose[cryptography]
+slowapi

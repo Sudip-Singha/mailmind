@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: mailmind-api
+    env: python
+    region: oregon
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_KEY
+        sync: false
+      - key: SUPABASE_JWT_SECRET
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: FREE_AI_CREDITS
+        value: 20
+      - key: PRO_AI_CREDITS
+        value: 500
+      - key: MAX_EMAILS_FETCH
+        value: 50
