@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "MailMind",
+    "slug": "mailmind",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "mailmind",
+    "icon": "./assets/icon.png",
+    "splash": { "backgroundColor": "#0A0A12" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.mailmind",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.yourname.mailmind",
+      "versionCode": 1,
+      "adaptiveIcon": { "backgroundColor": "#0A0A12" },
+      "permissions": ["INTERNET"]
+    },
+    "plugins": ["expo-router", "expo-secure-store"]
+  }
+}
